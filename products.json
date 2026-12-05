@@ -1,5 +1,34 @@
 {
-  "updated_at": "2026-12-03T03:50:00+09:00",
-  "disclosure": "이 페이지의 링크는 무신사·지그재그·에이블리 제휴 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다. 게시된 착장 이미지는 AI 가상 피팅으로 제작된 이미지이며 실제 착용감과 다를 수 있습니다.",
-  "items": []
+  "updated_at": "2026-12-06T09:00:00+09:00",
+  "disclosure": "이 페이지의 링크는 에이블리 제휴 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다. 게시된 착장 이미지·영상의 모델은 AI로 생성한 가상 인물이며 실제 착용감과 다를 수 있습니다. 가격·재고는 게시 시점 기준이며 변동될 수 있습니다.",
+  "items": [
+    {
+      "platform": "ably",
+      "product_id": "77295765",
+      "name": "로즐린 헤어리 딥브이 퍼 니트",
+      "price_text": "24,570원",
+      "url": "https://applink.a-bly.com/ynbklyl"
+    },
+    {
+      "platform": "ably",
+      "product_id": "77594221",
+      "name": "미니포에 애니 부츠컷 데님",
+      "price_text": "25,440원",
+      "url": "https://applink.a-bly.com/37i6ypq"
+    },
+    {
+      "platform": "ably",
+      "product_id": "77894864",
+      "name": "오브히 이브 레이스 브이넥 니트",
+      "price_text": "32,810원",
+      "url": "https://applink.a-bly.com/vt4jc9j"
+    },
+    {
+      "platform": "ably",
+      "product_id": "69368173",
+      "name": "제니오 벨 레이스 가디건",
+      "price_text": "29,980원",
+      "url": "https://applink.a-bly.com/l0niyqp"
+    }
+  ]
 }

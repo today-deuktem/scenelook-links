@@ -1,6 +1,165 @@
 {
-  "updated_at": "2026-12-03T03:50:00+09:00",
-  "intro": "키·체형이 다른 AI 전속 모델이 매일 12시, 새 코디를 입어봅니다.",
-  "disclosure": "이 페이지의 링크는 무신사·지그재그·에이블리 제휴 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다. 게시된 착장 이미지는 AI 가상 피팅으로 제작된 이미지이며 실제 착용감과 다를 수 있습니다.",
-  "looks": []
+  "updated_at": "2026-12-06T09:00:00+09:00",
+  "intro": "키·체형이 다른 AI 가상 모델에게 실제 판매 상품을 입혀 본 코디 모음입니다.",
+  "disclosure": "이 페이지의 링크는 에이블리 제휴 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다. 게시된 착장 이미지·영상의 모델은 AI로 생성한 가상 인물이며 실제 착용감과 다를 수 있습니다. 가격·재고는 게시 시점 기준이며 변동될 수 있습니다.",
+  "looks": [
+    {
+      "look_id": "SL-001",
+      "concept": "158 vs 172, 같은 부츠컷",
+      "persona": "지안 158 · 유나 163 · 세아 167 · 하린 172cm",
+      "image": "./assets/looks/sl-001.jpg",
+      "items": [
+        {
+          "slot": "top",
+          "name": "로즐린 헤어리 딥브이 퍼 니트",
+          "price_text": "24,570원"
+        },
+        {
+          "slot": "bottom",
+          "name": "미니포에 애니 부츠컷 데님",
+          "price_text": "25,440원"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 로즐린 헤어리 딥브이 퍼 니트",
+          "url": "https://applink.a-bly.com/ynbklyl"
+        },
+        {
+          "label": "에이블리 · 미니포에 애니 부츠컷 데님",
+          "url": "https://applink.a-bly.com/37i6ypq"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-002",
+      "concept": "부츠컷 하나로 3코디",
+      "persona": "유나 163cm 52kg · 부츠컷 M-기본",
+      "image": "./assets/looks/sl-002.jpg",
+      "items": [
+        {
+          "slot": "bottom",
+          "name": "미니포에 애니 부츠컷 데님",
+          "price_text": "25,440원"
+        },
+        {
+          "slot": "top",
+          "name": "로즐린 헤어리 딥브이 퍼 니트",
+          "price_text": "24,570원"
+        },
+        {
+          "slot": "top",
+          "name": "오브히 이브 레이스 브이넥 니트",
+          "price_text": "32,810원"
+        },
+        {
+          "slot": "top",
+          "name": "제니오 벨 레이스 가디건",
+          "price_text": "29,980원"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 미니포에 애니 부츠컷 데님",
+          "url": "https://applink.a-bly.com/37i6ypq"
+        },
+        {
+          "label": "에이블리 · 로즐린 헤어리 딥브이 퍼 니트",
+          "url": "https://applink.a-bly.com/ynbklyl"
+        },
+        {
+          "label": "에이블리 · 오브히 이브 레이스 브이넥 니트",
+          "url": "https://applink.a-bly.com/vt4jc9j"
+        },
+        {
+          "label": "에이블리 · 제니오 벨 레이스 가디건",
+          "url": "https://applink.a-bly.com/l0niyqp"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-003",
+      "concept": "163cm 52kg, 부츠컷 S? M?",
+      "persona": "유나 163cm 52kg · 추천 M-기본",
+      "image": "./assets/looks/sl-003.jpg",
+      "items": [
+        {
+          "slot": "bottom",
+          "name": "미니포에 애니 부츠컷 데님",
+          "price_text": "25,440원"
+        },
+        {
+          "slot": "top",
+          "name": "로즐린 헤어리 딥브이 퍼 니트",
+          "price_text": "24,570원"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 미니포에 애니 부츠컷 데님",
+          "url": "https://applink.a-bly.com/37i6ypq"
+        },
+        {
+          "label": "에이블리 · 로즐린 헤어리 딥브이 퍼 니트",
+          "url": "https://applink.a-bly.com/ynbklyl"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-004",
+      "concept": "레이스 니트 vs 레이스 가디건",
+      "persona": "유나 163cm 52kg",
+      "image": "./assets/looks/sl-004.jpg",
+      "items": [
+        {
+          "slot": "top",
+          "name": "오브히 이브 레이스 브이넥 니트",
+          "price_text": "32,810원"
+        },
+        {
+          "slot": "top",
+          "name": "제니오 벨 레이스 가디건",
+          "price_text": "29,980원"
+        },
+        {
+          "slot": "bottom",
+          "name": "미니포에 애니 부츠컷 데님",
+          "price_text": "25,440원"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 오브히 이브 레이스 브이넥 니트",
+          "url": "https://applink.a-bly.com/vt4jc9j"
+        },
+        {
+          "label": "에이블리 · 제니오 벨 레이스 가디건",
+          "url": "https://applink.a-bly.com/l0niyqp"
+        },
+        {
+          "label": "에이블리 · 미니포에 애니 부츠컷 데님",
+          "url": "https://applink.a-bly.com/37i6ypq"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-005",
+      "concept": "2만원대 레이스 가디건 디테일",
+      "persona": "세아 167cm 57kg · FREE",
+      "image": "./assets/looks/sl-005.jpg",
+      "items": [
+        {
+          "slot": "top",
+          "name": "제니오 벨 레이스 가디건",
+          "price_text": "29,980원"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 제니오 벨 레이스 가디건",
+          "url": "https://applink.a-bly.com/l0niyqp"
+        }
+      ]
+    }
+  ]
 }
