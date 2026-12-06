@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T09:00:00+09:00",
+  "updated_at": "2026-12-06T12:00:00+09:00",
   "intro": "키·체형이 다른 AI 가상 모델에게 실제 판매 상품을 입혀 본 코디 모음입니다.",
   "disclosure": "이 페이지의 링크는 에이블리 제휴 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다. 게시된 착장 이미지·영상의 모델은 AI로 생성한 가상 인물이며 실제 착용감과 다를 수 있습니다. 가격·재고는 게시 시점 기준이며 변동될 수 있습니다.",
   "looks": [
@@ -159,6 +159,99 @@
         {
           "label": "에이블리 · 제니오 벨 레이스 가디건",
           "url": "https://applink.a-bly.com/l0niyqp"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-006",
+      "concept": "158 vs 172, 같은 숏코트 FREE",
+      "persona": "지안 158 · 유나 163 · 세아 167 · 하린 172cm",
+      "image": "./assets/looks/sl-006.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "모디무드 전체누빔 라인 숏 하이넥 코트",
+          "price_text": "67,900원"
+        },
+        {
+          "slot": "bottom",
+          "name": "미니포에 애니 부츠컷 데님",
+          "price_text": "25,440원"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 모디무드 전체누빔 라인 숏 하이넥 코트",
+          "url": "https://applink.a-bly.com/70cryxd"
+        },
+        {
+          "label": "에이블리 · 미니포에 애니 부츠컷 데님",
+          "url": "https://applink.a-bly.com/37i6ypq"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-007",
+      "concept": "하이넥 숏코트 vs 무스탕",
+      "persona": "유나 163cm 52kg · 데님 M-기본",
+      "image": "./assets/looks/sl-007.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "모디무드 전체누빔 라인 숏 하이넥 코트",
+          "price_text": "67,900원"
+        },
+        {
+          "slot": "outer",
+          "name": "세르츠 퍼안감 하이넥 스웨이드 무스탕 자켓",
+          "price_text": "50,150원"
+        },
+        {
+          "slot": "bottom",
+          "name": "미니포에 애니 부츠컷 데님",
+          "price_text": "25,440원"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 모디무드 전체누빔 라인 숏 하이넥 코트",
+          "url": "https://applink.a-bly.com/70cryxd"
+        },
+        {
+          "label": "에이블리 · 세르츠 퍼안감 하이넥 스웨이드 무스탕 자켓",
+          "url": "https://applink.a-bly.com/zoz9bc2"
+        },
+        {
+          "label": "에이블리 · 미니포에 애니 부츠컷 데님",
+          "url": "https://applink.a-bly.com/37i6ypq"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-008",
+      "concept": "케이블 니트 + 기모 부츠컷 니트팬츠",
+      "persona": "세아 167cm 57kg · 팬츠 FREE-롱",
+      "image": "./assets/looks/sl-008.jpg",
+      "items": [
+        {
+          "slot": "top",
+          "name": "스노우 케이블 루즈핏 니트",
+          "price_text": "43,270원"
+        },
+        {
+          "slot": "bottom",
+          "name": "모아 기모 부츠컷 니트팬츠",
+          "price_text": "26,560원"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 스노우 케이블 루즈핏 니트",
+          "url": "https://applink.a-bly.com/bk7mjnx"
+        },
+        {
+          "label": "에이블리 · 모아 기모 부츠컷 니트팬츠",
+          "url": "https://applink.a-bly.com/f5zj1m9"
         }
       ]
     }
