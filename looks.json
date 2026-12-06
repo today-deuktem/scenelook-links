@@ -346,6 +346,155 @@
           "url": "https://applink.a-bly.com/37i6ypq"
         }
       ]
+    },
+    {
+      "look_id": "SL-011",
+      "concept": "이 코디 전체 얼마게? 퍼 자켓+데님",
+      "persona": "유나 163cm 52kg · FREE",
+      "image": "./assets/looks/sl-011.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "투버튼 헤어리 퍼 숏 트렌치 자켓",
+          "price_text": "39,800원"
+        },
+        {
+          "slot": "bottom",
+          "name": "피칸 세미 부츠컷 워싱 데님",
+          "price_text": "27,100원"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 투버튼 헤어리 퍼 숏 트렌치 자켓",
+          "url": "https://applink.a-bly.com/dcpl30y"
+        },
+        {
+          "label": "에이블리 · 피칸 세미 부츠컷 워싱 데님",
+          "url": "https://applink.a-bly.com/cb4a2yl"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-012",
+      "concept": "158 청바지 기장, 롱 vs 숏",
+      "persona": "지안 158cm 46kg · 청바지 S",
+      "image": "./assets/looks/sl-012.jpg",
+      "items": [
+        {
+          "slot": "top",
+          "name": "티에 단추 퍼 딥브이넥 니트",
+          "price_text": "23,800원"
+        },
+        {
+          "slot": "bottom",
+          "name": "루드 로우라이즈 부츠컷 청바지",
+          "price_text": "27,100원"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 티에 단추 퍼 딥브이넥 니트",
+          "url": "https://applink.a-bly.com/nbanqjp"
+        },
+        {
+          "label": "에이블리 · 루드 로우라이즈 부츠컷 청바지",
+          "url": "https://applink.a-bly.com/mfundqu"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-013",
+      "concept": "판매 사진 핏 확인, 퍼 하프 코트",
+      "persona": "지안 158 · 하린 172 · 코트 FREE",
+      "image": "./assets/looks/sl-013.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "소원 카라퍼 하프 코트",
+          "price_text": "65,000원"
+        },
+        {
+          "slot": "bottom",
+          "name": "애니 부츠컷 데님",
+          "price_text": "2만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 소원 카라퍼 하프 코트",
+          "url": "https://applink.a-bly.com/88b48k8"
+        },
+        {
+          "label": "에이블리 · 애니 부츠컷 데님",
+          "url": "https://applink.a-bly.com/37i6ypq"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-014",
+      "concept": "무스탕 1번 vs 2번",
+      "persona": "세아 167cm 57kg · 데님 L-롱",
+      "image": "./assets/looks/sl-014.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "설빈 스웨이드 퍼 트리밍 무스탕 자켓",
+          "price_text": "38,900원"
+        },
+        {
+          "slot": "outer",
+          "name": "미쯔 퍼 안감 더블버튼 무스탕 자켓",
+          "price_text": "56,050원"
+        },
+        {
+          "slot": "bottom",
+          "name": "애니 부츠컷 데님",
+          "price_text": "2만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 설빈 스웨이드 퍼 트리밍 무스탕 자켓",
+          "url": "https://applink.a-bly.com/yqdw59l"
+        },
+        {
+          "label": "에이블리 · 미쯔 퍼 안감 더블버튼 무스탕 자켓",
+          "url": "https://applink.a-bly.com/z8crtm3"
+        },
+        {
+          "label": "에이블리 · 애니 부츠컷 데님",
+          "url": "https://applink.a-bly.com/37i6ypq"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-015",
+      "concept": "퍼 코트 한 벌로 하루",
+      "persona": "하린 172cm 63kg · 코트 FREE",
+      "image": "./assets/looks/sl-015.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "포델 하이넥 퍼 하프 코트",
+          "price_text": "76,260원"
+        },
+        {
+          "slot": "bottom",
+          "name": "루드 로우라이즈 부츠컷 청바지",
+          "price_text": "27,100원"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 포델 하이넥 퍼 하프 코트",
+          "url": "https://applink.a-bly.com/wf8e224"
+        },
+        {
+          "label": "에이블리 · 루드 로우라이즈 부츠컷 청바지",
+          "url": "https://applink.a-bly.com/mfundqu"
+        }
+      ]
     }
   ]
 }
