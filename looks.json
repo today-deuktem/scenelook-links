@@ -613,6 +613,185 @@
           "url": "https://applink.a-bly.com/arzvm3n"
         }
       ]
+    },
+    {
+      "look_id": "SL-017",
+      "concept": "같은 163, 52kg vs 57kg 같은 옷 비교",
+      "persona": "유나 163cm 52kg · 유진 163cm 57kg · 같은 사이즈",
+      "image": "./assets/looks/sl-017.jpg",
+      "items": [
+        {
+          "slot": "top",
+          "name": "LOOK A · 크림 라운드 루즈핏 니트",
+          "price_text": "1만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK A · 투핀턱 차콜 와이드 슬랙스",
+          "price_text": "2만원대"
+        },
+        {
+          "slot": "top",
+          "name": "LOOK B · 크림 라운드 루즈핏 니트",
+          "price_text": "1만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK B · 차콜 H라인 롱스커트",
+          "price_text": "3만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 크림 라운드 루즈핏 니트",
+          "url": "https://applink.a-bly.com/9zsadyk"
+        },
+        {
+          "label": "에이블리 · 투핀턱 차콜 와이드 슬랙스",
+          "url": "https://applink.a-bly.com/5gnf3a0"
+        },
+        {
+          "label": "에이블리 · 차콜 H라인 롱스커트",
+          "url": "https://applink.a-bly.com/jpyqzz5"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-018",
+      "concept": "158 키작녀 겨울룩 4가지",
+      "persona": "지안 158cm 46kg · 아우터 FREE",
+      "image": "./assets/looks/sl-018.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "LOOK 01 · 빅카라 숏 더플코트",
+          "price_text": "5만원대"
+        },
+        {
+          "slot": "top",
+          "name": "LOOK 01 · 골지 폴라 니트",
+          "price_text": "1만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK 01 · 하이웨이스트 와이드 슬랙스",
+          "price_text": "2만원대"
+        },
+        {
+          "slot": "outer",
+          "name": "LOOK 02 · 하이넥 떡볶이 숏코트",
+          "price_text": "5만원대"
+        },
+        {
+          "slot": "top",
+          "name": "LOOK 02 · 블루 골지 터틀넥",
+          "price_text": "2만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK 02 · A라인 후리스 미디스커트",
+          "price_text": "2만원대"
+        },
+        {
+          "slot": "top",
+          "name": "LOOK 03 · 톤온톤 세미 크롭 가디건",
+          "price_text": "2만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK 03 · 연청 일자 데님",
+          "price_text": "3만원대"
+        },
+        {
+          "slot": "outer",
+          "name": "LOOK 04 · 카멜 울 하프코트",
+          "price_text": "10만원대"
+        },
+        {
+          "slot": "top",
+          "name": "LOOK 04 · 헤어리 하이넥 버튼 니트",
+          "price_text": "4만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK 04 · 슬림 일자 슬랙스",
+          "price_text": "4만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 빅카라 숏 더플코트",
+          "url": "https://applink.a-bly.com/ins7l5u"
+        },
+        {
+          "label": "에이블리 · 골지 폴라 니트",
+          "url": "https://applink.a-bly.com/1xrzpg8"
+        },
+        {
+          "label": "에이블리 · 하이웨이스트 와이드 슬랙스",
+          "url": "https://applink.a-bly.com/aa2e2kq"
+        },
+        {
+          "label": "에이블리 · 하이넥 떡볶이 숏코트",
+          "url": "https://applink.a-bly.com/37fr8up"
+        },
+        {
+          "label": "에이블리 · 블루 골지 터틀넥",
+          "url": "https://applink.a-bly.com/jj9kuvx"
+        },
+        {
+          "label": "에이블리 · A라인 후리스 미디스커트",
+          "url": "https://applink.a-bly.com/ig44erx"
+        },
+        {
+          "label": "에이블리 · 톤온톤 세미 크롭 가디건",
+          "url": "https://applink.a-bly.com/faq2k5o"
+        },
+        {
+          "label": "에이블리 · 연청 일자 데님",
+          "url": "https://applink.a-bly.com/wujwbiv"
+        },
+        {
+          "label": "에이블리 · 카멜 울 하프코트",
+          "url": "https://applink.a-bly.com/5jgh4hh"
+        },
+        {
+          "label": "에이블리 · 헤어리 하이넥 버튼 니트",
+          "url": "https://applink.a-bly.com/v9jozpe"
+        },
+        {
+          "label": "에이블리 · 슬림 일자 슬랙스",
+          "url": "https://applink.a-bly.com/1dador2"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-019",
+      "concept": "172 후드 숏패딩 + 카고 와이드",
+      "persona": "하린 172cm 63kg · 패딩 FREE, 카고 S",
+      "image": "./assets/looks/sl-019.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "LOOK 01 · 배색 후드 숏패딩",
+          "price_text": "4만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK 01 · 피그먼트 카고 와이드 팬츠",
+          "price_text": "3만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 배색 후드 숏패딩",
+          "url": "https://applink.a-bly.com/fqq0s0w"
+        },
+        {
+          "label": "에이블리 · 피그먼트 카고 와이드 팬츠",
+          "url": "https://applink.a-bly.com/kbfjeor"
+        }
+      ]
     }
   ]
 }
