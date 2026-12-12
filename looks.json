@@ -495,6 +495,124 @@
           "url": "https://applink.a-bly.com/mfundqu"
         }
       ]
+    },
+    {
+      "look_id": "SL-016",
+      "concept": "163 초겨울 출근룩 4가지",
+      "persona": "유나 163cm 52kg · 대부분 FREE",
+      "image": "./assets/looks/sl-016.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "LOOK 01 · 스웨이드 벨티드 롱 트렌치",
+          "price_text": "5만원대"
+        },
+        {
+          "slot": "top",
+          "name": "LOOK 01 · 크림 케이블 라운드 니트",
+          "price_text": "2만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK 01 · 모직 울 반바지",
+          "price_text": "2만원대"
+        },
+        {
+          "slot": "outer",
+          "name": "LOOK 02 · 크롭 트위드 노카라 자켓",
+          "price_text": "7만원대"
+        },
+        {
+          "slot": "top",
+          "name": "LOOK 02 · 타이 블라우스",
+          "price_text": "3만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK 02 · 플리츠 미디스커트",
+          "price_text": "1만원대"
+        },
+        {
+          "slot": "outer",
+          "name": "LOOK 03 · 네이비 하이넥 후드 모직 코트",
+          "price_text": "8만원대"
+        },
+        {
+          "slot": "top",
+          "name": "LOOK 03 · 슬림핏 코튼 셔츠",
+          "price_text": "1만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK 03 · 슬림 부츠컷 슬랙스",
+          "price_text": "2만원대"
+        },
+        {
+          "slot": "outer",
+          "name": "LOOK 04 · 퍼 트리밍 하이넥 패딩",
+          "price_text": "4만원대"
+        },
+        {
+          "slot": "top",
+          "name": "LOOK 04 · 골지 브이넥 니트",
+          "price_text": "2만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK 04 · 기모 스트레이트 데님",
+          "price_text": "5만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · LOOK 01 스웨이드 벨티드 롱 트렌치",
+          "url": "https://applink.a-bly.com/tppdl4x"
+        },
+        {
+          "label": "에이블리 · LOOK 01 크림 케이블 라운드 니트",
+          "url": "https://applink.a-bly.com/4byhkl7"
+        },
+        {
+          "label": "에이블리 · LOOK 01 모직 울 반바지",
+          "url": "https://applink.a-bly.com/r0gyf1t"
+        },
+        {
+          "label": "에이블리 · LOOK 02 크롭 트위드 노카라 자켓",
+          "url": "https://applink.a-bly.com/iwtcrt6"
+        },
+        {
+          "label": "에이블리 · LOOK 02 타이 블라우스",
+          "url": "https://applink.a-bly.com/ruuoq2i"
+        },
+        {
+          "label": "에이블리 · LOOK 02 플리츠 미디스커트",
+          "url": "https://applink.a-bly.com/v18k8wp"
+        },
+        {
+          "label": "에이블리 · LOOK 03 네이비 하이넥 후드 모직 코트",
+          "url": "https://applink.a-bly.com/edljup7"
+        },
+        {
+          "label": "에이블리 · LOOK 03 슬림핏 코튼 셔츠",
+          "url": "https://applink.a-bly.com/i62dc96"
+        },
+        {
+          "label": "에이블리 · LOOK 03 슬림 부츠컷 슬랙스",
+          "url": "https://applink.a-bly.com/qvg6a8x"
+        },
+        {
+          "label": "에이블리 · LOOK 04 퍼 트리밍 하이넥 패딩",
+          "url": "https://applink.a-bly.com/5tpnerk"
+        },
+        {
+          "label": "에이블리 · LOOK 04 골지 브이넥 니트",
+          "url": "https://applink.a-bly.com/w9p113p"
+        },
+        {
+          "label": "에이블리 · LOOK 04 기모 스트레이트 데님",
+          "url": "https://applink.a-bly.com/arzvm3n"
+        }
+      ]
     }
   ]
 }
