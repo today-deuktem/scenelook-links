@@ -792,6 +792,234 @@
           "url": "https://applink.a-bly.com/kbfjeor"
         }
       ]
+    },
+    {
+      "look_id": "SL-020",
+      "concept": "170 남자 겨울 데일리룩 4가지",
+      "persona": "준호 170cm 62kg · 상의 M, 하의 S",
+      "image": "./assets/looks/sl-020.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "LOOK 01 · 오버핏 크롭 패딩",
+          "price_text": "7만원대"
+        },
+        {
+          "slot": "top",
+          "name": "LOOK 01 · 레이어드 라운드 울 니트",
+          "price_text": "2만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK 01 · 기모 와이드 슬랙스",
+          "price_text": "2만원대"
+        },
+        {
+          "slot": "outer",
+          "name": "LOOK 02 · 오버핏 울 싱글 롱코트",
+          "price_text": "8만원대"
+        },
+        {
+          "slot": "top",
+          "name": "LOOK 02 · 하프터틀넥 니트",
+          "price_text": "2만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK 02 · 스트레이트핏 데님",
+          "price_text": "2만원대"
+        },
+        {
+          "slot": "outer",
+          "name": "LOOK 03 · 플리스 풀집업 후디",
+          "price_text": "5만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK 03 · 코듀로이 카고 팬츠",
+          "price_text": "3만원대"
+        },
+        {
+          "slot": "outer",
+          "name": "LOOK 04 · 양털 카라 크롭 레더 무스탕",
+          "price_text": "5만원대"
+        },
+        {
+          "slot": "top",
+          "name": "LOOK 04 · 특양면 오버핏 맨투맨",
+          "price_text": "2만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK 04 · 핀턱 와이드 슬랙스",
+          "price_text": "2만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 오버핏 크롭 패딩",
+          "url": "https://applink.a-bly.com/i42hoqq"
+        },
+        {
+          "label": "에이블리 · 레이어드 라운드 울 니트",
+          "url": "https://applink.a-bly.com/e0pf9zu"
+        },
+        {
+          "label": "에이블리 · 기모 와이드 슬랙스",
+          "url": "https://applink.a-bly.com/qsr8cfi"
+        },
+        {
+          "label": "에이블리 · 오버핏 울 싱글 롱코트",
+          "url": "https://applink.a-bly.com/f36254q"
+        },
+        {
+          "label": "에이블리 · 하프터틀넥 니트",
+          "url": "https://applink.a-bly.com/gmj4syv"
+        },
+        {
+          "label": "에이블리 · 스트레이트핏 데님",
+          "url": "https://applink.a-bly.com/58527ih"
+        },
+        {
+          "label": "에이블리 · 플리스 풀집업 후디",
+          "url": "https://applink.a-bly.com/4ocn21h"
+        },
+        {
+          "label": "에이블리 · 코듀로이 카고 팬츠",
+          "url": "https://applink.a-bly.com/x7u0z0c"
+        },
+        {
+          "label": "에이블리 · 양털 카라 크롭 레더 무스탕",
+          "url": "https://applink.a-bly.com/wmmn9gt"
+        },
+        {
+          "label": "에이블리 · 특양면 오버핏 맨투맨",
+          "url": "https://applink.a-bly.com/a3wkfg5"
+        },
+        {
+          "label": "에이블리 · 핀턱 와이드 슬랙스",
+          "url": "https://applink.a-bly.com/eb3zbby"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-021",
+      "concept": "167 연말 모임룩 4가지",
+      "persona": "세아 167cm 57kg · 대부분 FREE",
+      "image": "./assets/looks/sl-021.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "LOOK 01 · 슬림핏 트위드 자켓",
+          "price_text": "5만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK 01 · 자카드 새틴 미디스커트",
+          "price_text": "3만원대"
+        },
+        {
+          "slot": "dress",
+          "name": "LOOK 02 · 벨벳 코듀로이 원피스",
+          "price_text": "4만원대"
+        },
+        {
+          "slot": "outer",
+          "name": "LOOK 02 · 울 더블 벨티드 롱코트",
+          "price_text": "8만원대"
+        },
+        {
+          "slot": "dress",
+          "name": "LOOK 03 · 케이블 니트 원피스",
+          "price_text": "2만원대"
+        },
+        {
+          "slot": "outer",
+          "name": "LOOK 03 · 헤어리 카라 크롭 퍼자켓",
+          "price_text": "4만원대"
+        },
+        {
+          "slot": "top",
+          "name": "LOOK 04 · 벨벳 스퀘어넥 페플럼 탑",
+          "price_text": "7만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK 04 · 모직 핀턱 플리츠 미니스커트",
+          "price_text": "1만원대"
+        },
+        {
+          "slot": "outer",
+          "name": "LOOK 04 · 부클 하이넥 하프 트렌치",
+          "price_text": "7만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 슬림핏 트위드 자켓",
+          "url": "https://applink.a-bly.com/fknpjfc"
+        },
+        {
+          "label": "에이블리 · 자카드 새틴 미디스커트",
+          "url": "https://applink.a-bly.com/klcgyrj"
+        },
+        {
+          "label": "에이블리 · 벨벳 코듀로이 원피스",
+          "url": "https://applink.a-bly.com/8uwpi04"
+        },
+        {
+          "label": "에이블리 · 울 더블 벨티드 롱코트",
+          "url": "https://applink.a-bly.com/ox6cen1"
+        },
+        {
+          "label": "에이블리 · 케이블 니트 원피스",
+          "url": "https://applink.a-bly.com/hbt8ir0"
+        },
+        {
+          "label": "에이블리 · 헤어리 카라 크롭 퍼자켓",
+          "url": "https://applink.a-bly.com/uxc3w1o"
+        },
+        {
+          "label": "에이블리 · 벨벳 스퀘어넥 페플럼 탑",
+          "url": "https://applink.a-bly.com/v3kj0le"
+        },
+        {
+          "label": "에이블리 · 모직 핀턱 플리츠 미니스커트",
+          "url": "https://applink.a-bly.com/0usipup"
+        },
+        {
+          "label": "에이블리 · 부클 하이넥 하프 트렌치",
+          "url": "https://applink.a-bly.com/iyox5fa"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-022",
+      "concept": "180 퍼카라 무스탕 + 스트레이트 데님",
+      "persona": "시우 180cm 78kg · L",
+      "image": "./assets/looks/sl-022.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "LOOK 01 · 퍼카라 패디드 무스탕",
+          "price_text": "13만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK 01 · 스트레이트핏 데님",
+          "price_text": "2만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 퍼카라 패디드 무스탕",
+          "url": "https://applink.a-bly.com/f5yv5j1"
+        },
+        {
+          "label": "에이블리 · 스트레이트핏 데님",
+          "url": "https://applink.a-bly.com/58527ih"
+        }
+      ]
     }
   ]
 }
