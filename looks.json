@@ -1020,6 +1020,198 @@
           "url": "https://applink.a-bly.com/58527ih"
         }
       ]
+    },
+    {
+      "look_id": "SL-023",
+      "concept": "같은 163, 52kg vs 57kg 누가 더 나아?",
+      "persona": "유나 163cm 52kg · 유진 163cm 57kg · 같은 사이즈",
+      "image": "./assets/looks/sl-023.jpg",
+      "items": [
+        {
+          "slot": "top",
+          "name": "LOOK A · 앙고라 보트넥 니트",
+          "price_text": "3만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK A · 랜디스 워싱 와이드 데님",
+          "price_text": "2만원대"
+        },
+        {
+          "slot": "outer",
+          "name": "LOOK B · 무광 하이넥 크롭 패딩",
+          "price_text": "2만원대"
+        },
+        {
+          "slot": "set",
+          "name": "LOOK B · 골지 니트 롱스커트 세트",
+          "price_text": "3만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 앙고라 보트넥 니트",
+          "url": "https://applink.a-bly.com/umfzbu7"
+        },
+        {
+          "label": "에이블리 · 랜디스 워싱 와이드 데님",
+          "url": "https://applink.a-bly.com/b8ss9x7"
+        },
+        {
+          "label": "에이블리 · 무광 하이넥 크롭 패딩",
+          "url": "https://applink.a-bly.com/p0m394e"
+        },
+        {
+          "label": "에이블리 · 골지 니트 롱스커트 세트",
+          "url": "https://applink.a-bly.com/9sf2uo2"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-024",
+      "concept": "175 남자 겨울 출근룩 4가지",
+      "persona": "도현 175cm 70kg · 대부분 M",
+      "image": "./assets/looks/sl-024.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "LOOK 01 · 울라이크 오버핏 블레이저",
+          "price_text": "9만원대"
+        },
+        {
+          "slot": "top",
+          "name": "LOOK 01 · 오버핏 링클프리 셔츠",
+          "price_text": "1만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK 01 · 더블핀턱 와이드 슬랙스",
+          "price_text": "3만원대"
+        },
+        {
+          "slot": "outer",
+          "name": "LOOK 02 · 발마칸 코트",
+          "price_text": "9만원대"
+        },
+        {
+          "slot": "top",
+          "name": "LOOK 02 · 소프트 울 블렌드 니트",
+          "price_text": "3만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK 02 · 기모 와이드 슬랙스",
+          "price_text": "2만원대"
+        },
+        {
+          "slot": "top",
+          "name": "LOOK 03 · 골지 반집업 니트",
+          "price_text": "2만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK 03 · 코튼 핀턱 와이드 치노",
+          "price_text": "3만원대"
+        },
+        {
+          "slot": "outer",
+          "name": "LOOK 04 · 울 반코트 자켓",
+          "price_text": "3만원대"
+        },
+        {
+          "slot": "top",
+          "name": "LOOK 04 · 소프트 반폴라 니트",
+          "price_text": "2만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK 04 · 핀턱 와이드 슬랙스",
+          "price_text": "4만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 울라이크 오버핏 블레이저",
+          "url": "https://applink.a-bly.com/vx01yh2"
+        },
+        {
+          "label": "에이블리 · 오버핏 링클프리 셔츠",
+          "url": "https://applink.a-bly.com/o9bc7vk"
+        },
+        {
+          "label": "에이블리 · 더블핀턱 와이드 슬랙스",
+          "url": "https://applink.a-bly.com/y80xd0n"
+        },
+        {
+          "label": "에이블리 · 발마칸 코트",
+          "url": "https://applink.a-bly.com/dog764v"
+        },
+        {
+          "label": "에이블리 · 소프트 울 블렌드 니트",
+          "url": "https://applink.a-bly.com/x3c95yt"
+        },
+        {
+          "label": "에이블리 · 기모 와이드 슬랙스",
+          "url": "https://applink.a-bly.com/qsr8cfi"
+        },
+        {
+          "label": "에이블리 · 골지 반집업 니트",
+          "url": "https://applink.a-bly.com/ci0yf6z"
+        },
+        {
+          "label": "에이블리 · 코튼 핀턱 와이드 치노",
+          "url": "https://applink.a-bly.com/pubypw8"
+        },
+        {
+          "label": "에이블리 · 울 반코트 자켓",
+          "url": "https://applink.a-bly.com/n8qnm0h"
+        },
+        {
+          "label": "에이블리 · 소프트 반폴라 니트",
+          "url": "https://applink.a-bly.com/9am4mrb"
+        },
+        {
+          "label": "에이블리 · 핀턱 와이드 슬랙스",
+          "url": "https://applink.a-bly.com/zvb5l1j"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-025",
+      "concept": "185 그레이 롱코트 + 케이블 니트",
+      "persona": "태오 185cm 85kg · XL",
+      "image": "./assets/looks/sl-025.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "LOOK 01 · 오버핏 울 싱글 롱코트",
+          "price_text": "8만원대"
+        },
+        {
+          "slot": "top",
+          "name": "LOOK 01 · 소프트 케이블 니트",
+          "price_text": "4만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK 01 · 기모 세미와이드 슬랙스",
+          "price_text": "2만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 오버핏 울 싱글 롱코트",
+          "url": "https://applink.a-bly.com/f36254q"
+        },
+        {
+          "label": "에이블리 · 소프트 케이블 니트",
+          "url": "https://applink.a-bly.com/a4gttau"
+        },
+        {
+          "label": "에이블리 · 기모 세미와이드 슬랙스",
+          "url": "https://applink.a-bly.com/vu12ebu"
+        }
+      ]
     }
   ]
 }
