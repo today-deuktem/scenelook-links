@@ -1212,6 +1212,189 @@
           "url": "https://applink.a-bly.com/vu12ebu"
         }
       ]
+    },
+    {
+      "look_id": "SL-026",
+      "concept": "163 vs 172 같은 옷, 누가 더 나아?",
+      "persona": "유나 163cm 52kg · 하린 172cm 63kg · 같은 사이즈",
+      "image": "./assets/looks/sl-026.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "LOOK A · 울 더블 롱코트",
+          "price_text": "8만원대"
+        },
+        {
+          "slot": "top",
+          "name": "LOOK A · 꽈배기 터틀넥 니트",
+          "price_text": "3만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK A · 키큰녀 와이드 부츠컷 데님",
+          "price_text": "5만원대"
+        },
+        {
+          "slot": "outer",
+          "name": "LOOK B · 볼륨 하이넥 후드 숏패딩",
+          "price_text": "6만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK B · 투턱 핀턱 와이드 슬랙스",
+          "price_text": "2만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 울 더블 롱코트",
+          "url": "https://applink.a-bly.com/4q993af"
+        },
+        {
+          "label": "에이블리 · 꽈배기 터틀넥 니트",
+          "url": "https://applink.a-bly.com/mkr5umx"
+        },
+        {
+          "label": "에이블리 · 키큰녀 와이드 부츠컷 데님",
+          "url": "https://applink.a-bly.com/b58zb9b"
+        },
+        {
+          "label": "에이블리 · 볼륨 하이넥 후드 숏패딩",
+          "url": "https://applink.a-bly.com/0oedgxh"
+        },
+        {
+          "label": "에이블리 · 투턱 핀턱 와이드 슬랙스",
+          "url": "https://applink.a-bly.com/omgnipf"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-027",
+      "concept": "172 여자 겨울 출근룩 4가지",
+      "persona": "하린 172cm 63kg · 대부분 FREE·S",
+      "image": "./assets/looks/sl-027.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "LOOK 01 · 그레이 테일러드 자켓",
+          "price_text": "4만원대"
+        },
+        {
+          "slot": "top",
+          "name": "LOOK 01 · 소프트 목폴라 니트",
+          "price_text": "2만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK 01 · 핀턱 와이드 슬랙스",
+          "price_text": "2만원대"
+        },
+        {
+          "slot": "outer",
+          "name": "LOOK 02 · 금장버튼 울 롱코트",
+          "price_text": "11만원대"
+        },
+        {
+          "slot": "top",
+          "name": "LOOK 02 · 오버핏 목폴라 니트",
+          "price_text": "2만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK 02 · 벨트 핀턱 모직 슬랙스",
+          "price_text": "5만원대"
+        },
+        {
+          "slot": "outer",
+          "name": "LOOK 03 · 헤링본 더블 자켓",
+          "price_text": "5만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK 03 · 세미와이드 롱슬랙스",
+          "price_text": "6만원대"
+        },
+        {
+          "slot": "top",
+          "name": "LOOK 04 · 하이넥 카라 니트 가디건",
+          "price_text": "3만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK 04 · 히든밴딩 부츠컷 팬츠",
+          "price_text": "2만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 그레이 테일러드 자켓",
+          "url": "https://applink.a-bly.com/y3bd8ua"
+        },
+        {
+          "label": "에이블리 · 소프트 목폴라 니트",
+          "url": "https://applink.a-bly.com/uv3os5k"
+        },
+        {
+          "label": "에이블리 · 핀턱 와이드 슬랙스",
+          "url": "https://applink.a-bly.com/7e61ywi"
+        },
+        {
+          "label": "에이블리 · 금장버튼 울 롱코트",
+          "url": "https://applink.a-bly.com/suwqd3s"
+        },
+        {
+          "label": "에이블리 · 오버핏 목폴라 니트",
+          "url": "https://applink.a-bly.com/0g9cpof"
+        },
+        {
+          "label": "에이블리 · 벨트 핀턱 모직 슬랙스",
+          "url": "https://applink.a-bly.com/tpye6cy"
+        },
+        {
+          "label": "에이블리 · 헤링본 더블 자켓",
+          "url": "https://applink.a-bly.com/41vafhi"
+        },
+        {
+          "label": "에이블리 · 세미와이드 롱슬랙스",
+          "url": "https://applink.a-bly.com/lnlh1hs"
+        },
+        {
+          "label": "에이블리 · 하이넥 카라 니트 가디건",
+          "url": "https://applink.a-bly.com/vm7q5f8"
+        },
+        {
+          "label": "에이블리 · 히든밴딩 부츠컷 팬츠",
+          "url": "https://applink.a-bly.com/c0paiv6"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-028",
+      "concept": "158 후드퍼 롱패딩 + 흑청 부츠컷",
+      "persona": "지안 158cm 46kg · 롱패딩 Free, 데님 S",
+      "image": "./assets/looks/sl-028.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "LOOK 01 · 후드퍼 벨트 롱패딩",
+          "price_text": "5만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK 01 · 기모 흑청 세미부츠컷",
+          "price_text": "4만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 후드퍼 벨트 롱패딩",
+          "url": "https://applink.a-bly.com/5xgoqdx"
+        },
+        {
+          "label": "에이블리 · 기모 흑청 세미부츠컷",
+          "url": "https://applink.a-bly.com/60oa0jj"
+        }
+      ]
     }
   ]
 }
