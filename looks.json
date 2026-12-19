@@ -1395,6 +1395,154 @@
           "url": "https://applink.a-bly.com/60oa0jj"
         }
       ]
+    },
+    {
+      "look_id": "SL-029",
+      "concept": "167 송년회 파티룩 4가지",
+      "persona": "세아 167cm 57kg · 대부분 FREE, 레더 스커트 S",
+      "image": "./assets/looks/sl-029.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "LOOK 01 · 쥬얼 버튼 트위드 자켓",
+          "price_text": "9만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK 01 · 새틴 머메이드 롱스커트",
+          "price_text": "4만원대"
+        },
+        {
+          "slot": "dress",
+          "name": "LOOK 02 · 쥬얼리 버튼 벨벳 플레어 원피스",
+          "price_text": "6만원대"
+        },
+        {
+          "slot": "outer",
+          "name": "LOOK 03 · 울 캐시미어 크롭 가디건",
+          "price_text": "2만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK 03 · H라인 레더 미디스커트",
+          "price_text": "2만원대"
+        },
+        {
+          "slot": "dress",
+          "name": "LOOK 04 · 반폴라 핀턱 롱 니트원피스",
+          "price_text": "3만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 쥬얼 버튼 트위드 자켓",
+          "url": "https://applink.a-bly.com/j6oyrx6"
+        },
+        {
+          "label": "에이블리 · 새틴 머메이드 롱스커트",
+          "url": "https://applink.a-bly.com/n9vqa3l"
+        },
+        {
+          "label": "에이블리 · 쥬얼리 버튼 벨벳 플레어 원피스",
+          "url": "https://applink.a-bly.com/cebjtix"
+        },
+        {
+          "label": "에이블리 · 울 캐시미어 크롭 가디건",
+          "url": "https://applink.a-bly.com/pgju4jq"
+        },
+        {
+          "label": "에이블리 · H라인 레더 미디스커트",
+          "url": "https://applink.a-bly.com/j7m0wul"
+        },
+        {
+          "label": "에이블리 · 반폴라 핀턱 롱 니트원피스",
+          "url": "https://applink.a-bly.com/xdzhoc7"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-030",
+      "concept": "175·163 커플 니트, 케이블 vs 노르딕",
+      "persona": "도현 175cm 70kg · 유나 163cm 52kg",
+      "image": "./assets/looks/sl-030.jpg",
+      "items": [
+        {
+          "slot": "top",
+          "name": "LOOK A · 커플 무지 케이블 니트",
+          "price_text": "3만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK A · 남자 와이드 뒷밴딩 슬랙스",
+          "price_text": "2만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK A · H라인 레더 미디스커트",
+          "price_text": "2만원대"
+        },
+        {
+          "slot": "outer",
+          "name": "LOOK B · 눈꽃 노르딕 커플 가디건",
+          "price_text": "3만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK B · 남자 와이드 뒷밴딩 슬랙스",
+          "price_text": "2만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK B · H라인 레더 미디스커트",
+          "price_text": "2만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 커플 무지 케이블 니트",
+          "url": "https://applink.a-bly.com/apphjlv"
+        },
+        {
+          "label": "에이블리 · 남자 와이드 뒷밴딩 슬랙스",
+          "url": "https://applink.a-bly.com/eb3zbby"
+        },
+        {
+          "label": "에이블리 · H라인 레더 미디스커트",
+          "url": "https://applink.a-bly.com/j7m0wul"
+        },
+        {
+          "label": "에이블리 · 눈꽃 노르딕 커플 가디건",
+          "url": "https://applink.a-bly.com/iin47g2"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-031",
+      "concept": "170 남자 한파 크롭 숏패딩",
+      "persona": "준호 170cm 62kg · 패딩 M, 슬랙스 M",
+      "image": "./assets/looks/sl-031.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "LOOK 01 · 오버핏 하이넥 크롭 패딩",
+          "price_text": "4만원대"
+        },
+        {
+          "slot": "bottom",
+          "name": "LOOK 01 · 남자 기모 와이드 슬랙스",
+          "price_text": "2만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 오버핏 하이넥 크롭 패딩",
+          "url": "https://applink.a-bly.com/twdq2v3"
+        },
+        {
+          "label": "에이블리 · 남자 기모 와이드 슬랙스",
+          "url": "https://applink.a-bly.com/qsr8cfi"
+        }
+      ]
     }
   ]
 }
