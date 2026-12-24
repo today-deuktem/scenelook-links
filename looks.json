@@ -1798,6 +1798,310 @@
           "url": "https://applink.a-bly.com/d0o786p"
         }
       ]
+    },
+    {
+      "look_id": "SL-044",
+      "concept": "158cm vs 172cm 같은 롱패딩, 기장이 이렇게 달라요",
+      "persona": "1번 지안 158cm 46kg · 2번 하린 172cm 63kg · 둘 다 FREE",
+      "image": "./assets/looks/sl-044.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "LOOK 01 · 퍼 후드 벨티드 롱패딩",
+          "price_text": "4만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 퍼 후드 벨티드 롱패딩",
+          "url": "https://applink.a-bly.com/mc6udju"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-045",
+      "concept": "170cm vs 185cm 같은 롱패딩, 남자 키별 기장",
+      "persona": "1번 준호 170cm 62kg · 2번 태오 185cm 85kg · 둘 다 L",
+      "image": "./assets/looks/sl-045.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "LOOK 01 · 셔츠카라 롱패딩 코트",
+          "price_text": "8만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 셔츠카라 롱패딩 코트",
+          "url": "https://applink.a-bly.com/kkvtlo9"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-046",
+      "concept": "163cm vs 167cm 같은 트위드 자켓, 출근룩",
+      "persona": "1번 유나 163cm 52kg · 2번 세아 167cm 57kg · 둘 다 FREE",
+      "image": "./assets/looks/sl-046.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "LOOK 01 · 라운드넥 트위드 숏자켓",
+          "price_text": "6만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 라운드넥 트위드 숏자켓",
+          "url": "https://applink.a-bly.com/fmw87xw"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-047",
+      "concept": "175cm vs 180cm 같은 스웨이드 블루종",
+      "persona": "1번 도현 175cm 70kg · 2번 시우 180cm 78kg · 둘 다 XL(90~95)",
+      "image": "./assets/looks/sl-047.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "LOOK 01 · 스웨이드 크롭 블루종",
+          "price_text": "3만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 스웨이드 크롭 블루종",
+          "url": "https://applink.a-bly.com/wrq155l"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-048",
+      "concept": "158cm vs 163cm 같은 니트 미니원피스, 주말 데이트",
+      "persona": "1번 지안 158cm 46kg · 2번 유나 163cm 52kg · 둘 다 FREE",
+      "image": "./assets/looks/sl-048.jpg",
+      "items": [
+        {
+          "slot": "dress",
+          "name": "LOOK 01 · 꽈배기 니트 미니원피스",
+          "price_text": "3만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 꽈배기 니트 미니원피스",
+          "url": "https://applink.a-bly.com/0sdmfiq"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-049",
+      "concept": "175cm vs 185cm 같은 발마칸 하프코트",
+      "persona": "1번 도현 175cm 70kg · 2번 태오 185cm 85kg · 둘 다 FREE",
+      "image": "./assets/looks/sl-049.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "LOOK 01 · 울 발마칸 하프코트",
+          "price_text": "6만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 울 발마칸 하프코트",
+          "url": "https://applink.a-bly.com/qwm63a1"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-050",
+      "concept": "158cm vs 172cm 같은 코듀로이 와이드팬츠",
+      "persona": "1번 지안 158cm 46kg · 2번 하린 172cm 63kg · 둘 다 S-160",
+      "image": "./assets/looks/sl-050.jpg",
+      "items": [
+        {
+          "slot": "bottom",
+          "name": "LOOK 01 · 골덴 코듀로이 와이드팬츠",
+          "price_text": "2만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 골덴 코듀로이 와이드팬츠",
+          "url": "https://applink.a-bly.com/dhrwl8e"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-051",
+      "concept": "170cm vs 185cm 같은 코듀로이 와이드팬츠",
+      "persona": "1번 준호 170cm 62kg · 2번 태오 185cm 85kg · 둘 다 F2 롱",
+      "image": "./assets/looks/sl-051.jpg",
+      "items": [
+        {
+          "slot": "bottom",
+          "name": "LOOK 01 · 2단기장 핀턱 코듀로이 와이드팬츠",
+          "price_text": "2만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 2단기장 핀턱 코듀로이 와이드팬츠",
+          "url": "https://applink.a-bly.com/zy88yqw"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-052",
+      "concept": "163cm vs 172cm 같은 하프코트, 주말 코디",
+      "persona": "1번 유나 163cm 52kg · 2번 하린 172cm 63kg · 둘 다 FREE",
+      "image": "./assets/looks/sl-052.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "LOOK 01 · 하이넥 허리끈 A라인 하프코트",
+          "price_text": "3만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 하이넥 허리끈 A라인 하프코트",
+          "url": "https://applink.a-bly.com/jved5e0"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-053",
+      "concept": "175cm vs 185cm 같은 체크 셔츠자켓",
+      "persona": "1번 도현 175cm 70kg · 2번 태오 185cm 85kg · 둘 다 FREE",
+      "image": "./assets/looks/sl-053.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "LOOK 01 · 양털안감 모직 체크 셔츠자켓",
+          "price_text": "2만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 양털안감 모직 체크 셔츠자켓",
+          "url": "https://applink.a-bly.com/xadmoof"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-054",
+      "concept": "158cm vs 167cm 같은 니트 롱원피스",
+      "persona": "1번 지안 158cm 46kg · 2번 세아 167cm 57kg · 둘 다 FREE",
+      "image": "./assets/looks/sl-054.jpg",
+      "items": [
+        {
+          "slot": "dress",
+          "name": "LOOK 01 · 반폴라 셔링 니트 롱원피스",
+          "price_text": "3만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 반폴라 셔링 니트 롱원피스",
+          "url": "https://applink.a-bly.com/usvbh60"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-055",
+      "concept": "170cm vs 180cm 같은 노르딕 가디건",
+      "persona": "1번 준호 170cm 62kg · 2번 시우 180cm 78kg · 둘 다 FREE",
+      "image": "./assets/looks/sl-055.jpg",
+      "items": [
+        {
+          "slot": "top",
+          "name": "LOOK 01 · 노르딕 라운드 니트 가디건",
+          "price_text": "3만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 노르딕 라운드 니트 가디건",
+          "url": "https://applink.a-bly.com/yxotao3"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-056",
+      "concept": "158cm vs 172cm 같은 카고 조거팬츠",
+      "persona": "1번 지안 158cm 46kg · 2번 하린 172cm 63kg · 둘 다 S",
+      "image": "./assets/looks/sl-056.jpg",
+      "items": [
+        {
+          "slot": "bottom",
+          "name": "LOOK 01 · 키작녀 카고 조거팬츠",
+          "price_text": "2만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 키작녀 카고 조거팬츠",
+          "url": "https://applink.a-bly.com/pki0hh5"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-057",
+      "concept": "170cm vs 180cm 같은 패딩 블루종",
+      "persona": "1번 준호 170cm 62kg · 2번 시우 180cm 78kg · 둘 다 L(100)",
+      "image": "./assets/looks/sl-057.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "LOOK 01 · 오버핏 하이넥 패딩 블루종",
+          "price_text": "5만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 오버핏 하이넥 패딩 블루종",
+          "url": "https://applink.a-bly.com/pd43mvx"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-058",
+      "concept": "163cm vs 167cm 같은 블랙 미니원피스, 연말 모임",
+      "persona": "1번 유나 163cm 52kg · 2번 세아 167cm 57kg · 둘 다 FREE",
+      "image": "./assets/looks/sl-058.jpg",
+      "items": [
+        {
+          "slot": "dress",
+          "name": "LOOK 01 · 울 반목 캡소매 미니원피스",
+          "price_text": "2만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 울 반목 캡소매 미니원피스",
+          "url": "https://applink.a-bly.com/571pqyx"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-059",
+      "concept": "175cm vs 180cm 같은 오버핏 맨투맨",
+      "persona": "1번 도현 175cm 70kg · 2번 시우 180cm 78kg · 둘 다 FREE",
+      "image": "./assets/looks/sl-059.jpg",
+      "items": [
+        {
+          "slot": "top",
+          "name": "LOOK 01 · 헤비웨이트 오버핏 맨투맨",
+          "price_text": "1만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 헤비웨이트 오버핏 맨투맨",
+          "url": "https://applink.a-bly.com/sm1sva5"
+        }
+      ]
     }
   ]
 }
