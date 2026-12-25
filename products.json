@@ -1501,13 +1501,6 @@
       "url": "https://s.zigzag.kr/abr/OLeC049BmR"
     },
     {
-      "platform": "ably",
-      "product_id": "15995508",
-      "name": "더블 맥 롱코트",
-      "price_text": "4만원대",
-      "url": "https://applink.a-bly.com/n6mhlvi"
-    },
-    {
       "platform": "zigzag",
       "product_id": "173557612",
       "name": "포켓 브이넥 롱 가디건",
@@ -1646,6 +1639,13 @@
       "name": "모직 블루종 자켓",
       "price_text": "7만원대",
       "url": "https://applink.a-bly.com/r6oc78g"
+    },
+    {
+      "platform": "ably",
+      "product_id": "77742298",
+      "name": "피크드 더블 롱코트",
+      "price_text": "11만원대",
+      "url": "https://applink.a-bly.com/80smi3s"
     }
   ]
 }

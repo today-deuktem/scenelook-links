@@ -3530,20 +3530,20 @@
     },
     {
       "look_id": "SL-135",
-      "concept": "175cm vs 185cm 같은 더블 맥코트",
+      "concept": "175cm vs 185cm 같은 더블 롱코트",
       "persona": "1번 도현 175cm 70kg · 2번 태오 185cm 85kg · 둘 다 FREE",
       "image": "./assets/looks/sl-135.jpg",
       "items": [
         {
           "slot": "outer",
-          "name": "LOOK 01 · 더블 맥 롱코트",
-          "price_text": "4만원대"
+          "name": "LOOK 01 · 피크드 더블 롱코트",
+          "price_text": "11만원대"
         }
       ],
       "links": [
         {
-          "label": "에이블리 · 더블 맥 롱코트",
-          "url": "https://applink.a-bly.com/n6mhlvi"
+          "label": "에이블리 · 피크드 더블 롱코트",
+          "url": "https://applink.a-bly.com/80smi3s"
         }
       ]
     },
