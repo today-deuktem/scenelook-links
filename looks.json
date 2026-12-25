@@ -2406,6 +2406,538 @@
           "url": "https://applink.a-bly.com/eysfzzn"
         }
       ]
+    },
+    {
+      "look_id": "SL-076",
+      "concept": "158cm vs 172cm 같은 떡볶이 코트",
+      "persona": "1번 지안 158cm 46kg · 2번 하린 172cm 63kg · 둘 다 FREE",
+      "image": "./assets/looks/sl-076.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "LOOK 01 · 더플 하프코트",
+          "price_text": "5만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "지그재그 · 더플 하프코트",
+          "url": "https://s.zigzag.kr/abr/RNyT2EEqJm"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-077",
+      "concept": "170cm vs 185cm 같은 떡볶이 코트",
+      "persona": "1번 준호 170cm 62kg · 2번 태오 185cm 85kg · 둘 다 FREE",
+      "image": "./assets/looks/sl-077.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "LOOK 01 · 울 후드 떡볶이 코트",
+          "price_text": "8만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 울 후드 떡볶이 코트",
+          "url": "https://applink.a-bly.com/a9z3dbp"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-078",
+      "concept": "158cm vs 167cm 같은 부츠컷 슬랙스, 기장 차이",
+      "persona": "1번 지안 158cm 46kg · 2번 세아 167cm 57kg · 둘 다 M 롱",
+      "image": "./assets/looks/sl-078.jpg",
+      "items": [
+        {
+          "slot": "bottom",
+          "name": "LOOK 01 · 기모 부츠컷 슬랙스",
+          "price_text": "2만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 기모 부츠컷 슬랙스",
+          "url": "https://applink.a-bly.com/wy4rdlg"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-079",
+      "concept": "175cm vs 180cm 같은 와이드 슬랙스",
+      "persona": "1번 도현 175cm 70kg · 2번 시우 180cm 78kg · 둘 다 M",
+      "image": "./assets/looks/sl-079.jpg",
+      "items": [
+        {
+          "slot": "bottom",
+          "name": "LOOK 01 · 투턱 기모 와이드 슬랙스",
+          "price_text": "6만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 투턱 기모 와이드 슬랙스",
+          "url": "https://applink.a-bly.com/v09e4g6"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-080",
+      "concept": "158cm vs 167cm 같은 후드 숏패딩",
+      "persona": "1번 지안 158cm 46kg · 2번 세아 167cm 57kg · 둘 다 FREE",
+      "image": "./assets/looks/sl-080.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "LOOK 01 · 하이넥 후드 퀼팅 숏패딩",
+          "price_text": "3만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 하이넥 후드 퀼팅 숏패딩",
+          "url": "https://applink.a-bly.com/k6ehjvm"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-081",
+      "concept": "170cm vs 180cm 같은 퀼팅 숏패딩",
+      "persona": "1번 준호 170cm 62kg · 2번 시우 180cm 78kg · 둘 다 FREE",
+      "image": "./assets/looks/sl-081.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "LOOK 01 · 지그재그 퀼팅 숏패딩",
+          "price_text": "6만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 지그재그 퀼팅 숏패딩",
+          "url": "https://applink.a-bly.com/i9n1vtu"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-082",
+      "concept": "158cm vs 172cm 같은 롱 니트원피스",
+      "persona": "1번 지안 158cm 46kg · 2번 하린 172cm 63kg · 둘 다 FREE",
+      "image": "./assets/looks/sl-082.jpg",
+      "items": [
+        {
+          "slot": "dress",
+          "name": "LOOK 01 · 하프집업 골지 롱 니트원피스",
+          "price_text": "4만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "지그재그 · 하프집업 골지 롱 니트원피스",
+          "url": "https://s.zigzag.kr/abr/L3JtruoSVQ"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-083",
+      "concept": "175cm vs 185cm 같은 꽈배기 니트",
+      "persona": "1번 도현 175cm 70kg · 2번 태오 185cm 85kg · 둘 다 L",
+      "image": "./assets/looks/sl-083.jpg",
+      "items": [
+        {
+          "slot": "top",
+          "name": "LOOK 01 · 세미오버핏 꽈배기 니트",
+          "price_text": "4만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 세미오버핏 꽈배기 니트",
+          "url": "https://applink.a-bly.com/w7660np"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-084",
+      "concept": "163cm 52kg vs 57kg 같은 울 하프코트",
+      "persona": "1번 유나 163cm 52kg · 2번 유진 163cm 57kg · 둘 다 FREE",
+      "image": "./assets/looks/sl-084.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "LOOK 01 · 더블버튼 울 하프코트",
+          "price_text": "4만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 더블버튼 울 하프코트",
+          "url": "https://applink.a-bly.com/my2rhxm"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-085",
+      "concept": "170cm vs 185cm 같은 스웨이드 항공점퍼",
+      "persona": "1번 준호 170cm 62kg · 2번 태오 185cm 85kg · 둘 다 L",
+      "image": "./assets/looks/sl-085.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "LOOK 01 · 스웨이드 후드 항공점퍼",
+          "price_text": "8만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 스웨이드 후드 항공점퍼",
+          "url": "https://applink.a-bly.com/8rycdjc"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-086",
+      "concept": "158cm vs 167cm 같은 코듀로이 스커트",
+      "persona": "1번 지안 158cm 46kg · 2번 세아 167cm 57kg · 둘 다 M",
+      "image": "./assets/looks/sl-086.jpg",
+      "items": [
+        {
+          "slot": "bottom",
+          "name": "LOOK 01 · 코듀로이 롱스커트",
+          "price_text": "6만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "지그재그 · 코듀로이 롱스커트",
+          "url": "https://s.zigzag.kr/abr/qzINXLHbtZ"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-087",
+      "concept": "175cm vs 180cm 같은 카라 니트",
+      "persona": "1번 도현 175cm 70kg · 2번 시우 180cm 78kg · 둘 다 L",
+      "image": "./assets/looks/sl-087.jpg",
+      "items": [
+        {
+          "slot": "top",
+          "name": "LOOK 01 · 소프트 케이블 카라 니트",
+          "price_text": "4만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 소프트 케이블 카라 니트",
+          "url": "https://applink.a-bly.com/s9rlrut"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-088",
+      "concept": "158cm vs 163cm 같은 레이어드 카라 니트",
+      "persona": "1번 지안 158cm 46kg · 2번 유나 163cm 52kg · 둘 다 FREE",
+      "image": "./assets/looks/sl-088.jpg",
+      "items": [
+        {
+          "slot": "top",
+          "name": "LOOK 01 · 셔츠 레이어드 카라 니트",
+          "price_text": "4만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "지그재그 · 셔츠 레이어드 카라 니트",
+          "url": "https://s.zigzag.kr/abr/x3HIQ21PoC"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-089",
+      "concept": "170cm vs 185cm 같은 세미와이드 데님, 기장 차이",
+      "persona": "1번 준호 170cm 62kg · 2번 태오 185cm 85kg · 둘 다 L(32) 일반",
+      "image": "./assets/looks/sl-089.jpg",
+      "items": [
+        {
+          "slot": "bottom",
+          "name": "LOOK 01 · 샌드워싱 세미와이드 데님",
+          "price_text": "2만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 샌드워싱 세미와이드 데님",
+          "url": "https://applink.a-bly.com/zsq7mqr"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-090",
+      "concept": "163cm vs 172cm 같은 울 롱스커트",
+      "persona": "1번 유나 163cm 52kg · 2번 하린 172cm 63kg · 둘 다 M",
+      "image": "./assets/looks/sl-090.jpg",
+      "items": [
+        {
+          "slot": "bottom",
+          "name": "LOOK 01 · 울 블렌드 플레어 롱스커트",
+          "price_text": "3만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 울 블렌드 플레어 롱스커트",
+          "url": "https://applink.a-bly.com/sy5umq7"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-091",
+      "concept": "175cm vs 185cm 같은 싱글 롱코트",
+      "persona": "1번 도현 175cm 70kg · 2번 태오 185cm 85kg · 둘 다 FREE",
+      "image": "./assets/looks/sl-091.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "LOOK 01 · 싱글 롱코트",
+          "price_text": "8만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 싱글 롱코트",
+          "url": "https://applink.a-bly.com/pdtoa6v"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-092",
+      "concept": "163cm vs 172cm 같은 퍼 후드집업",
+      "persona": "1번 유나 163cm 52kg · 2번 하린 172cm 63kg · 둘 다 FREE",
+      "image": "./assets/looks/sl-092.jpg",
+      "items": [
+        {
+          "slot": "top",
+          "name": "LOOK 01 · 퍼 후드 기모 집업",
+          "price_text": "7만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "지그재그 · 퍼 후드 기모 집업",
+          "url": "https://s.zigzag.kr/abr/jvxndjI1xL"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-093",
+      "concept": "170cm vs 180cm 같은 무지 후드티",
+      "persona": "1번 준호 170cm 62kg · 2번 시우 180cm 78kg · 둘 다 XL",
+      "image": "./assets/looks/sl-093.jpg",
+      "items": [
+        {
+          "slot": "top",
+          "name": "LOOK 01 · 무지 스웻 후드티",
+          "price_text": "3만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 무지 스웻 후드티",
+          "url": "https://applink.a-bly.com/3krlbm9"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-094",
+      "concept": "158cm vs 167cm 같은 배색 카라 니트",
+      "persona": "1번 지안 158cm 46kg · 2번 세아 167cm 57kg · 둘 다 FREE",
+      "image": "./assets/looks/sl-094.jpg",
+      "items": [
+        {
+          "slot": "top",
+          "name": "LOOK 01 · 배색 카라 니트",
+          "price_text": "3만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 배색 카라 니트",
+          "url": "https://applink.a-bly.com/b3u4n8l"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-095",
+      "concept": "175cm vs 180cm 같은 레더 자켓",
+      "persona": "1번 도현 175cm 70kg · 2번 시우 180cm 78kg · 둘 다 L",
+      "image": "./assets/looks/sl-095.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "LOOK 01 · 투웨이 페이크 레더 자켓",
+          "price_text": "7만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 투웨이 페이크 레더 자켓",
+          "url": "https://applink.a-bly.com/xku2gr9"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-096",
+      "concept": "158cm vs 172cm 같은 플리츠 스커트",
+      "persona": "1번 지안 158cm 46kg · 2번 하린 172cm 63kg · 둘 다 FREE",
+      "image": "./assets/looks/sl-096.jpg",
+      "items": [
+        {
+          "slot": "bottom",
+          "name": "LOOK 01 · 기모 플리츠 미디스커트",
+          "price_text": "3만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "지그재그 · 기모 플리츠 미디스커트",
+          "url": "https://s.zigzag.kr/abr/jHg9YifbWQ"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-097",
+      "concept": "170cm vs 185cm 같은 코듀로이 더플코트",
+      "persona": "1번 준호 170cm 62kg · 2번 태오 185cm 85kg · 둘 다 FREE",
+      "image": "./assets/looks/sl-097.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "LOOK 01 · 코듀로이 보아 더플코트",
+          "price_text": "7만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 코듀로이 보아 더플코트",
+          "url": "https://applink.a-bly.com/rcfyl9i"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-098",
+      "concept": "163cm vs 167cm 같은 루즈핏 카라 니트",
+      "persona": "1번 유나 163cm 52kg · 2번 세아 167cm 57kg · 둘 다 FREE",
+      "image": "./assets/looks/sl-098.jpg",
+      "items": [
+        {
+          "slot": "top",
+          "name": "LOOK 01 · 루즈핏 카라 니트",
+          "price_text": "6만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "지그재그 · 루즈핏 카라 니트",
+          "url": "https://s.zigzag.kr/abr/vzJ4dVVxbc"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-099",
+      "concept": "175cm vs 180cm 같은 패딩 롱코트",
+      "persona": "1번 도현 175cm 70kg · 2번 시우 180cm 78kg · 둘 다 FREE",
+      "image": "./assets/looks/sl-099.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "LOOK 01 · 싱글 카라 패딩 롱코트",
+          "price_text": "8만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 싱글 카라 패딩 롱코트",
+          "url": "https://applink.a-bly.com/3a9ljhe"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-100",
+      "concept": "158cm vs 167cm 같은 스트라이프 미디스커트",
+      "persona": "1번 지안 158cm 46kg · 2번 세아 167cm 57kg · 둘 다 FREE",
+      "image": "./assets/looks/sl-100.jpg",
+      "items": [
+        {
+          "slot": "bottom",
+          "name": "LOOK 01 · 스트라이프 미디스커트",
+          "price_text": "3만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "지그재그 · 스트라이프 미디스커트",
+          "url": "https://s.zigzag.kr/abr/JGe573TbYU"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-101",
+      "concept": "170cm vs 180cm 같은 벌룬 트레이닝팬츠, 기장 차이",
+      "persona": "1번 준호 170cm 62kg · 2번 시우 180cm 78kg · 둘 다 F2 기본",
+      "image": "./assets/looks/sl-101.jpg",
+      "items": [
+        {
+          "slot": "bottom",
+          "name": "LOOK 01 · 기모 벌룬 와이드 트레이닝팬츠",
+          "price_text": "2만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 기모 벌룬 와이드 트레이닝팬츠",
+          "url": "https://applink.a-bly.com/igi19dz"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-102",
+      "concept": "158cm vs 163cm 같은 A라인 니트원피스",
+      "persona": "1번 지안 158cm 46kg · 2번 유나 163cm 52kg · 둘 다 FREE",
+      "image": "./assets/looks/sl-102.jpg",
+      "items": [
+        {
+          "slot": "dress",
+          "name": "LOOK 01 · 허리셔링 롱 니트원피스",
+          "price_text": "3만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 허리셔링 롱 니트원피스",
+          "url": "https://applink.a-bly.com/p3yfkdt"
+        }
+      ]
+    },
+    {
+      "look_id": "SL-103",
+      "concept": "175cm vs 185cm 같은 후드 MA-1",
+      "persona": "1번 도현 175cm 70kg · 2번 태오 185cm 85kg · 둘 다 3사이즈",
+      "image": "./assets/looks/sl-103.jpg",
+      "items": [
+        {
+          "slot": "outer",
+          "name": "LOOK 01 · 투웨이 후드 MA-1",
+          "price_text": "5만원대"
+        }
+      ],
+      "links": [
+        {
+          "label": "에이블리 · 투웨이 후드 MA-1",
+          "url": "https://applink.a-bly.com/olck3tw"
+        }
+      ]
     }
   ]
 }
